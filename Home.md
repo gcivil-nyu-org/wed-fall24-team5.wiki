@@ -1,1 +1,1 @@
-### Welcome to the Food Donation App's wiki!
+Welcome to the Food Donation App's wiki!
