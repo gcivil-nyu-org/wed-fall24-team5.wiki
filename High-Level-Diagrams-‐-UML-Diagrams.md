@@ -1,2 +1,3 @@
-* Use Case Diagrams
-* Sequence Diagrams
+## Use Case Diagrams
+
+## Sequence Diagrams
