@@ -30,7 +30,7 @@ A recipient is an individual or organization in need of food or other resources.
 * As a donor, I want to be able to create new organizations so that I can manage donations across different entities
 * As a donor, I want to view a detailed dashboard for each organization I am part of so that I can see my donation listings, donation history, manage orders, and other relevant information
 
-## 3.4 Manage Organization
+## 3.4 Manage Organization - Donor
 * As an administrator of an organization I want to modify organization details so that other users can have up to date information about my organization and where to pick up food
 * As an administrator of an organization I want to delete my organization so that If it stops donating, that it is no longer listed anywhere, and declutter my dashboard
 
