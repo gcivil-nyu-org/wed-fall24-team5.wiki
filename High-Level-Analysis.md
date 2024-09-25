@@ -1,7 +1,7 @@
 # High Level Analysis
 
 # 1. Context Diagram
-![Context Diagram](https://github.com/gcivil-nyu-org/wed-fall24-team5/blob/7-spike-create-a-detailed-use-case-diagram/system_design_docs/context_diagrams/context_diagram.jpg)
+![Context Diagram](https://github.com/gcivil-nyu-org/wed-fall24-team5/blob/635fe415bcfc2a784a034b534dd0dd9ff30954b6/system_design_docs/context_diagrams/context_diagram.jpg)
 
 ***
 
